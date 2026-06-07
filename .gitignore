@@ -1,0 +1,22 @@
+.DS_Store
+
+# Resume source and generated artifacts
+*.tex
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Temporary LaTeX/build files
+_tmp/
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Local editor files
+.vscode/
+.idea/
